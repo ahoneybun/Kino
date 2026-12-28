@@ -1,0 +1,9 @@
+# Bazzite's own apps, as its KDE installer puts them on the stick
+# (github.com/ublue-os/bazzite, installer/kde_flatpaks/flatpaks). An ISO
+# install starts with the same set as installing Bazzite and switching to
+# Kino; Kino's extras (system_files/usr/share/kino/flatpaks)
+# still come from Flathub on the first boot with a network connection.
+app/org.mozilla.firefox/x86_64/stable
+app/org.kde.haruna/x86_64/stable
+app/com.github.tchx84.Flatseal/x86_64/stable
+app/org.gnome.Firmware/x86_64/stable
